@@ -26,6 +26,7 @@ Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https:/
 | [0027-remove-element](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,6 +36,7 @@ Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https:/
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -44,4 +46,8 @@ Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https:/
 | ------- |
 | [0125-valid-palindrome](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0344-reverse-string) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/JiEun11/leetcode-js-solutions/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
