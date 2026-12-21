@@ -1,10 +1,12 @@
 var moveZeroes = function (nums) {
     let write = 0;
 
-    // Copy nonzero values to the front in their original order.
     for (let read = 0; read < nums.length; read++) {
+        // keep nonzero values.
         if (nums[read] !== 0) {
+            // 1. Copy the current nonzero value to nums[write]
             nums[write] = nums[read];
+            // 2. Move write to the next position
             write++;
         }
     }
