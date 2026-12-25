@@ -24,7 +24,7 @@ var isPalindrome = function(s) {
             continue;
         }
 
-        // A mismathced pair means the string is not a palindrome.
+        // A mismatched pair means the string is not a palindrome.
         if (s[left].toLowerCase() !== s[right].toLowerCase()) {
             return false;
         }
